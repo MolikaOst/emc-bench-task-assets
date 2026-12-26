@@ -1,0 +1,66 @@
+{
+  "task": "dut-auto-power-02",
+  "version": "v2.1r2",
+  "archive": "dut-auto-power-02-v21r2-inputs.zip",
+  "size_bytes": 319366,
+  "sha256": "490e5b85942b78bfb51a4a7042b2c30679e0b97787126f168041857ef1cec5fc",
+  "file_count": 11,
+  "notes": "Includes sim_budget_runner_v21.py parse_spd_ports regex fix for optional $Package prefix; preserves v2.1/ untouched.",
+  "files": [
+    {
+      "path": "dut_board.spd",
+      "size_bytes": 299058,
+      "sha256": "9feab79eafca2a4a36cc486a0a2a557af4b0f856bd8035790972189794d4f69a"
+    },
+    {
+      "path": "dut_bom.csv",
+      "size_bytes": 1980,
+      "sha256": "27b234f41785a8398bad9320cda430a37d339c16911658d58824aeae3f45a18e"
+    },
+    {
+      "path": "dut_copper_preview.png",
+      "size_bytes": 69679,
+      "sha256": "45d08747a71f038682acb262312b2ff9ad73fb95a175e70e8f9e5b0db410d9d0"
+    },
+    {
+      "path": "operating_conditions.md",
+      "size_bytes": 4345,
+      "sha256": "781216d2998ce6f7932592c12e14898be2c655bfb73e23509e4c1072cb06a3a4"
+    },
+    {
+      "path": "reports/chamber_13v5_fail.png",
+      "size_bytes": 68136,
+      "sha256": "3fbc4668c0ddc0352ecd8fcd7b27c217f9d16981996f70a165cacdc3d9db0819"
+    },
+    {
+      "path": "reports/chamber_6v_coldcrank.png",
+      "size_bytes": 119682,
+      "sha256": "c39a99ba7aca248f874cf97e2562a7de72a4b2ee772b80682fb383eed8ef64dc"
+    },
+    {
+      "path": "specs/component_datasheets.json",
+      "size_bytes": 19915,
+      "sha256": "9dbd9cbf59bd627bccb78b4c017e55b37e50064985dbc58493368af70150f52e"
+    },
+    {
+      "path": "specs/component_datasheets.md",
+      "size_bytes": 7025,
+      "sha256": "3fb182972115e917f89402d55f32402ec5445f311ecf43e3e120921f9e3a4280"
+    },
+    {
+      "path": "tools/emc_sandbox_helper_v21.py",
+      "size_bytes": 12317,
+      "sha256": "e8391a5f0fd0ebcb97aee11f1675a2ccaf44ea621761a6476ebb5fc50c117a15"
+    },
+    {
+      "path": "tools/sim_budget_runner_v21.ps1",
+      "size_bytes": 1515,
+      "sha256": "f020cdffb9aa0c2d9ad83d207d446c27ae522c0199e46b3004c040863f19488e"
+    },
+    {
+      "path": "tools/sim_budget_runner_v21.py",
+      "size_bytes": 10895,
+      "sha256": "8abc8bb98aad29f28925fb993f52d9ac1c7f8bdd92129df83b546ac49f6d1f2b"
+    }
+  ]
+}
